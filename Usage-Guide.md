@@ -1,3 +1,5 @@
+The app works all throught India.
+
 #### Steps to auto-book 
 1. Please register on [Cowin](https://www.cowin.gov.in/home), add beneficiaries that need vaccination and then, come back here for automated bookings. 
 2. Enter mobile number to get SMS OTP 
