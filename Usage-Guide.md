@@ -13,6 +13,7 @@
 > 4. \*Same preferences apply to all the selected beneficiaries 
 6. Tracking for availabile slots
 > 1. Select area and Press on "Track Availability"/"Track Availability and Book" - You can do this by state & district or based on pincode. Please be careful with your selection because the booking can happen any matching vaccination center with availability.
+> 2. If you are not able to see the table within 5 seconds, then the tracking is not happening. Please refresh and start over.
 7. Booking once the tracking is active 
 > 1. The app is continously looking for availability 
 > 2. You will have to keep entering the OTP from time to time(Approximately every 15 mins). The app will speak out if this is required.
