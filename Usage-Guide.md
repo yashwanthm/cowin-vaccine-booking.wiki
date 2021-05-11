@@ -1,7 +1,7 @@
 The app works all throught India.
 Link to site: [https://yashwanthm.github.io/cowin-vaccine-booking/](https://yashwanthm.github.io/cowin-vaccine-booking/)
 
-#### Steps to auto-book 
+#### Steps to auto-book Covid Vaccination slot
 1. Please register on [Cowin](https://www.cowin.gov.in/home), add beneficiaries that need vaccination and then, come back here for automated bookings. 
 2. Enter mobile number to get SMS OTP 
 3. Enter the OTP received from Cowin via SMS 
