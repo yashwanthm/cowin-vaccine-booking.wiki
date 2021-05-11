@@ -13,6 +13,8 @@
 > 4. \*Same preferences apply to all the selected beneficiaries 
 6. Tracking for availabile slots
 > 1. Select area and Press on "Track Availability"/"Track Availability and Book" - You can do this by state & district or based on pincode. Please be careful with your selection because the booking can happen any matching vaccination center with availability.
+
+![Covid Vaccine Booking Confirmation](https://user-images.githubusercontent.com/1220402/117762325-88f2cb00-b246-11eb-9e0c-38a21026c4e5.jpg)
 > 2. If you are not able to see the table within 5 seconds, then the tracking is not happening. Please refresh and start over.
 7. Booking once the tracking is active 
 > 1. The app is continously looking for availability 
@@ -21,3 +23,4 @@
 > 4. When a slot is available to book, you will have to enter a Captcha code. The app will again speak out if this is required.
 > 5. Once you enter the captch, the actual booking attempt will happen. 
 > **There are limited number of slots opening up and it is running out almost instantly. Please keep feeding in OTPs when the session expires to input the captcha available to book as soon as there's availability. It takes time(days)
+
