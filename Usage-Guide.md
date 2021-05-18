@@ -1,6 +1,12 @@
 The app works all throught India. However, your state level vaccination rules still apply.
 Link to site: [https://yashwanthm.github.io/cowin-vaccine-booking/](https://yashwanthm.github.io/cowin-vaccine-booking/)\
-\
+
+This app also supports the newly added features on Cowin for
+* Dose based availability
+* Captcha code 
+* Paid/Free selection
+* Age Group Selection
+
 *Please be careful with the location selection as the booking can automatically happen at any center that has availability within your selected region.\
 *If you are on mobile, make sure that you keep the tab active and the auto screenlock is off.Tracking will be automatically paused unless your device has a way to keeping the app from pausing when it goes to background.\
 **There are limited number of slots opening up and it is running out almost instantly. Please keep feeding in OTPs when the session expires to input the captcha available to book as soon as there's availability. It takes time, it took me 2 days to get a slot.\
