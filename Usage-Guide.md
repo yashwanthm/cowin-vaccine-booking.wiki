@@ -11,6 +11,7 @@ This app also supports the newly added features on Cowin for
 *If you are on mobile, make sure that you keep the tab active and the auto screenlock is off.Tracking will be automatically paused unless your device has a way to keeping the app from pausing when it goes to background.\
 **There are limited number of slots opening up and it is running out almost instantly. Please keep feeding in OTPs when the session expires to input the captcha available to book as soon as there's availability. It takes time, it took me 2 days to get a slot.\
 *You can choose to track availability. Simply do not login. You can do so when there's availability.
+**If you are tracking availability notifications by other means, just refresh and press track as soon as you get such notification so that the app is forced to pick up availability at that moment.
 
 #### Steps to auto-book Covid Vaccination slot
 1. Please register on [Cowin](https://www.cowin.gov.in/home), add beneficiaries that need vaccination and then, come back here for automated bookings. 
