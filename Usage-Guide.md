@@ -1,7 +1,8 @@
 The app works all throught India. However, your state level vaccination rules still apply.
 Link to site: [https://yashwanthm.github.io/cowin-vaccine-booking/](https://yashwanthm.github.io/cowin-vaccine-booking/)\
 
-This app also supports the newly added features on Cowin for
+This app supports
+* Booking for multiple beneficiaries
 * Dose based availability
 * Captcha code 
 * Paid/Free selection
