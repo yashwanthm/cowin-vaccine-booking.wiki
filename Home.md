@@ -17,3 +17,6 @@ This app supports
 *You can choose to track availability. Simply do not login. You can do so when there's availability.
 **If you are tracking availability notifications by other means, just refresh and press track as soon as you get such notification so that the app is forced to pick up availability at that moment.
 *Avoid having multiple tabs or instances active for each IP. When tracking is on, try not to simultaneously search on Cowin from the same IP Address.
+
+## FAQs: https://github.com/yashwanthm/cowin-vaccine-booking/wiki/FAQs
+## Usage Guide: https://github.com/yashwanthm/cowin-vaccine-booking/wiki/Usage-Guide
