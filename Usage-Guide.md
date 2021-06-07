@@ -15,6 +15,11 @@ This app supports
 **If you are tracking availability notifications by other means, just refresh and press track as soon as you get such notification so that the app is forced to pick up availability at that moment.
 *Avoid having multiple tabs or instances active for each IP. When tracking is on, try not to simultaneously search on Cowin from the same IP Address.
 
+### FAQs: https://github.com/yashwanthm/cowin-vaccine-booking/wiki/FAQs
+
+
+
+
 #### Steps to auto-book Covid Vaccination slot
 1. Please register on [Cowin](https://www.cowin.gov.in/home), add beneficiaries that need vaccination and then, come back here for automated bookings. 
 2. Enter mobile number to get SMS OTP 
