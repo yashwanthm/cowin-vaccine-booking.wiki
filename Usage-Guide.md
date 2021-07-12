@@ -29,7 +29,7 @@ This app supports
 > 1.  Make sure you select the beneficiaries that need a vaccine. Click on the left side checkbox to select. 
 > 2. If you do not see beneficiaries, please login onto Cowin, add them and come back here. 
 5. Select booking preferences 
-> 1. Vaccine Type - Please choose any unless you are trying for a sencond dose 
+> 1. Vaccine Type - Please choose any unless you are trying for a second dose 
 > 2. Age group 
 > 3. Dose - wether it's your first dose or second. 
 > 4. \*Same preferences apply to all the selected beneficiaries 
@@ -41,7 +41,7 @@ This app supports
 > 2. You will have to keep entering the OTP from time to time(Approximately every 15 mins). The app will speak out if this is required.
 > 3. You will see availability information. This is without any filtering for you to understand what else exists outside of your preferences.
 > 4. CAPTCHA IS NOT REQUIRED - When a slot is available to book, you will have to enter a Captcha code. The app will again speak out if this is required.
-> 5. CAPTCHA IS NOT REQUIRED. BOOKING WIKL BE DKNE AUTOMATICALLY. Once you enter the captch, the actual booking attempt will happen. 
+> 5. CAPTCHA IS NOT REQUIRED. BOOKING WILL BE DONE AUTOMATICALLY. Once you enter the captch, the actual booking attempt will happen. 
 > **There are limited number of slots opening up and it is running out almost instantly. Please keep feeding in OTPs when the session expires to input the captcha available to book as soon as there's availability. It takes time(days)
 
 ![Covid Vaccine Booking Confirmation](https://user-images.githubusercontent.com/1220402/117762325-88f2cb00-b246-11eb-9e0c-38a21026c4e5.jpg)
